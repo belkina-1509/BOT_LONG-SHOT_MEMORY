@@ -1,0 +1,8 @@
+# Telegram bot (aiogram 3.x)
+aiogram>=3.0.0
+
+# OpenAI-совместимый API (PROXI)
+openai>=1.0.0
+
+# Загрузка переменных из .env
+python-dotenv>=1.0.0
